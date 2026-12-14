@@ -9,41 +9,41 @@ Cách làm: [docs/06](../docs/06-tram-4-luat.md). Khuôn: **NẾU** chỉ số v
 - Vế KHÔNG THÌ: phản xạ đầu tiên của bạn khi đèn này đỏ, viết thành điều cấm.
 - Dòng `VÀ` tuỳ chọn: không cần thì xoá dòng đó.
 
-## Luật 1 · <!-- TODO: id chỉ số, thêm ⏹ nếu là luật ngừng -->
-- NẾU: <!-- TODO: id, phép so sánh, ngưỡng bằng số -->
-- TRONG: <!-- TODO: bao lâu (2 tuần, 2 đợt liên tiếp …) hoặc trên bao nhiêu khách -->
-- VÀ: <!-- tuỳ chọn: mẫu đủ lớn, ví dụ "mỗi đợt ≥ … người" -->
-- THÌ: <!-- TODO: động từ + việc cụ thể làm được sáng thứ Hai tới -->
-- KHÔNG THÌ: <!-- TODO: điều bị cấm -->
+## Luật 1 · L1 ⏹
+- NẾU: L1 <30.6% trong báo cáo activation
+- TRONG: 2 cohort tuần liên tiếp
+- VÀ: mỗi cohort có ít nhất 1.000 đăng ký mới
+- THÌ: Đóng băng việc tăng ngân sách quảng cáo, phỏng vấn 8 người không hoàn tất biên bản và thử một sửa đổi onboarding trong 7 ngày.
+- KHÔNG THÌ: Không tăng chi quảng cáo để bù cho luồng kích hoạt yếu.
 
-## Luật 2 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+## Luật 2 · L2 ⏹
+- NẾU: L2 <4.59%
+- TRONG: 2 cohort trial liên tiếp đã đủ 30 ngày
+- VÀ: mỗi cohort có ít nhất 500 tài khoản trial hợp lệ
+- THÌ: Dừng mở rộng campaign trả phí, gọi 10 người đã tạo biên bản nhưng chưa trả tiền và thử một thay đổi paywall.
+- KHÔNG THÌ: Không kéo dài trial hoặc thêm giảm giá để che conversion thấp.
 
-## Luật 3 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+## Luật 3 · O2
+- NẾU: O2 >46.500đ/người/tháng
+- TRONG: 2 kỳ hóa đơn tuần liên tiếp
+- VÀ: nhóm 10% dùng nặng có ít nhất 10 thuê bao trả tiền
+- THÌ: Chuyển nhóm vượt trần sang model rẻ hơn, đặt cảnh báo cứng ở 46.500đ và yêu cầu khách xác nhận trước khi phát sinh thêm chi phí.
+- KHÔNG THÌ: Không để tài khoản dùng không giới hạn và không tắt log theo user.
 
-## Luật 4 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+## Luật 4 · O3 ⏹
+- NẾU: O3 >1.253,89đ/người miễn phí/tháng
+- TRONG: 1 kỳ hóa đơn tháng đã khép sổ
+- VÀ: có ít nhất 1.000 tài khoản miễn phí hoạt động trong kỳ
+- THÌ: Đóng băng việc tăng quota miễn phí, đối chiếu log inference với hóa đơn trong 2 ngày và chỉ giữ luồng demo không phát sinh AI cho đến khi chi phí được xác nhận.
+- KHÔNG THÌ: Không tăng quota free hoặc mua thêm quảng cáo để bù cho chi phí inference miễn phí.
 
-## Luật 5 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+## Luật 5 · G1 ⏹
+- NẾU: G1 >8 tháng
+- TRONG: 2 cohort thuê bao mới liên tiếp ở kỳ chốt tháng
+- VÀ: mỗi cohort có ít nhất 100 thuê bao trả tiền và đã phân bổ đủ AI cost paid/free
+- THÌ: Dừng scale quảng cáo, lập báo cáo payback theo kênh và trình quyết định kill kênh CAC cao trước kỳ ngân sách kế tiếp.
+- KHÔNG THÌ: Không đổi định nghĩa payback hoặc loại chi phí free khỏi phép tính để làm đèn xanh.
 
 ## Guardrail
 
-- <!-- TODO: chỉ số nào không được xấu đi khi bạn đẩy chỉ số nào, ở mức nào. Ví dụ dạng: "Khi đẩy [chỉ số chính] lên, [chỉ số khác] không được vượt [mức]; vượt thì thay đổi đó không tính là thắng." -->
+- Khi hạ chi phí AI để cải thiện O2/O3, tỷ lệ biên bản dùng được trong 5 phút không được giảm hơn 2 điểm phần trăm so với cùng cohort trước thay đổi; đo từ log hoàn tất, và hoàn tác rollout nếu vượt mức đó.

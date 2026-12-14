@@ -96,10 +96,10 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Keeply" / "B · Harbor Docs" / "C · Tổng đài AI đặt vé" / "D · tên sản phẩm của bạn" -->
+- Họ và tên: Chu Mai Hong
+- Mã học viên: 2A202603377
+- Lớp: K5 · Track 1
+- Bài đã chọn: A · Keeply 
 
 | Trạm | Ở đâu |
 |---|---|
@@ -114,6 +114,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 <!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
 
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L1 · Kích hoạt ngày đầu · 34% (4.080/12.000) · XANH.
+- Luật chạy đầu tiên: Luật 4, vì O3 ước tính 2.500đ/người dùng miễn phí/tháng, vượt ngưỡng đỏ 1.253,89đ; trước hết đóng băng việc tăng quota miễn phí và đối chiếu hóa đơn AI.
+- Tôi sẽ KHÔNG: đổ thêm ngân sách quảng cáo hoặc kéo dài gói miễn phí để che lấp chi phí AI và chuyển đổi yếu.

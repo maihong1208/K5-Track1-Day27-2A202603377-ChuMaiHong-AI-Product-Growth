@@ -4,18 +4,18 @@ Cách làm: [docs/03](../docs/03-tram-1-mo-hinh.md). Trả lời theo **thực t
 
 ## Ba câu hỏi
 
-- Ai trả tiền: <!-- TODO: ai ký séc, ai bấm thanh toán HÔM NAY? Một cá nhân, một doanh nghiệp, hay một đối tác chia doanh thu? -->
-- Ai dùng: <!-- TODO: ai mở sản phẩm hằng ngày, hằng tuần? Có phải cùng người trả tiền không? -->
-- Chạm người dùng cuối: <!-- TODO: có bên trung gian không? Có thì bạn chạm người dùng cuối qua bề mặt cụ thể nào (app, cuộc gọi, dữ liệu, thương hiệu)? Không có trung gian thì ghi "Không có trung gian" và vì sao -->
+- Ai trả tiền: Cá nhân tự mua gói Keeply 99.000đ/tháng; không có doanh nghiệp hay đối tác trả thay.
+- Ai dùng: Chính cá nhân đăng ký dùng app để ghi và lưu biên bản họp; người trả tiền và người dùng là một.
+- Chạm người dùng cuối: Không có bên trung gian; Keeply chạm người dùng trực tiếp qua app và biên bản họ tạo.
 
 ## Câu chốt loại
 
-- Loại: <!-- TODO: chọn MỘT: B2C / B2B / B2B2C -->
-- Câu chốt: <!-- TODO: một câu có "vì". Mẫu: "Chúng tôi là B2B2C vì tiền đến từ [X], người dùng thật là khách của [X], và chúng tôi chạm được họ qua [bề mặt cụ thể]." -->
+- Loại: B2C
+- Câu chốt: Keeply là B2C vì cá nhân tự trả tiền, chính cá nhân đó dùng sản phẩm và công ty chạm họ trực tiếp qua app, không qua bên mua hay nền tảng trung gian.
 
 ## Bộ chỉ số của mô hình: đo được hay chưa
 
-Chép **mọi** chỉ số trong slide "Bộ chỉ số B2C / B2B / B2B2C" của deck Day 27 (trên LMS), đúng bộ của loại bạn vừa chốt. Thêm dòng nếu cần. Cột "Trạng thái" chỉ dùng một trong ba cụm:
+Deck Day 27 không có trong repo hiện tại, nên bảng dưới là checklist B2C cốt lõi suy ra từ đề Keeply, chưa thể xác nhận là chép đủ mọi chỉ số trên slide LMS. Đối chiếu slide trước khi nộp; không coi danh sách này là bản chép nguyên văn.
 
 - `Đo được hôm nay`: cột 3 ghi số nằm ở đâu (bảng nào, báo cáo nào, Khối 1 hay Khối 2);
 - `Chưa đo được, làm được trong 2 tuần`: cột 3 ghi cần gì;
@@ -23,9 +23,13 @@ Chép **mọi** chỉ số trong slide "Bộ chỉ số B2C / B2B / B2B2C" của
 
 | Chỉ số | Trạng thái | Số nằm ở đâu / cần gì để đo |
 |---|---|---|
-| <!-- TODO: tên chỉ số trong deck --> | <!-- TODO --> | <!-- TODO --> |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
+| Kích hoạt ngày đầu | Đo được hôm nay | Khối 2: 4.080/12.000 đăng ký mới lưu biên bản ngay ngày đầu (34%). |
+| Trial-to-paid conversion | Đo được hôm nay | Khối 2: 5,1%; cần CRM/cổng thanh toán để kiểm lại mẫu số và cửa sổ chuyển đổi. |
+| W1 / W4 retention theo cohort | Đo được hôm nay | Khối 2 có tỷ lệ từng cohort; cần cỡ cohort để tính tỷ lệ gộp có trọng số. |
+| CAC và payback | Đo được hôm nay | Khối 1: CAC 420.000đ; payback tháng đầu chỉ là ước tính từ chi phí AI giả định. Cần chi quảng cáo và biên lợi nhuận thực tế theo cohort. |
+| Chi phí AI theo người trả tiền | Đo được hôm nay | Khối 1: trung bình 28.000đ/tháng; đối chiếu hóa đơn nhà cung cấp với số người trả tiền. |
+| Chi phí AI nhóm 10% dùng nặng nhất | Chưa đo được, làm được trong 2 tuần | Cần xuất log AI theo user ID đã ẩn danh, xếp theo chi phí và tính trung bình nhóm 10% cao nhất; có báo cáo đầu tiên ngày 28/12/2026. |
+| Chi phí AI người dùng miễn phí | Đo được hôm nay | Khối 1: 2.500đ/người/tháng; Khối 2 có 9.000 người miễn phí. Đây là ước tính mô hình, cần hóa đơn/log để xác nhận. |
+| Số thuê bao trả tiền cuối tháng | Đo được hôm nay | Khối 2: 610 người trả tiền cuối tháng; đối chiếu báo cáo billing. |
+| Doanh thu thuê bao tháng | Đo được hôm nay | Ước tính từ Khối 1 × Khối 2: 610 × 99.000đ = 60.390.000đ, chưa trừ hoàn tiền/thuế. |
+| Churn người trả tiền | Chưa đo được, làm được trong 2 tuần | Cần cohort billing đủ một chu kỳ gia hạn và định nghĩa rõ hoàn tiền/hủy; báo cáo đầu tiên ngày 28/12/2026. |
